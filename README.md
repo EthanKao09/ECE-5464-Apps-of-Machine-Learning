@@ -1,20 +1,14 @@
-# Applications of Machine Learning
+# Applications of Machine Learning (ECE 5464)
 
-**ECE 5464 · Ethan Kao**
+My code and write-ups from the course. Each homework uses a different real dataset.
 
-Hands-on machine learning on real-world datasets, from data quality reports to supervised and unsupervised models.
+- HW1: data quality report on 100K+ hospital records from the UCI diabetes dataset. I wrote a small profiling class (`StatsReport.py`) and did some charts in Tableau.
+- HW2: decision trees to predict hospital readmission, both yes/no and 3-class (`Part3.py`), plus a mushroom classification tree.
+- HW3: KNN on an imbalanced dataset with resampling and scaling, and linear regression on MLB batting stats to predict salary.
+- HW4: logistic regression with polynomial features (looked at ROC-AUC, precision and recall), and an MLP regressor for income from census data.
+- HW5: k-means on the mushroom dataset, choosing k with silhouette scores.
+- `Paper Review.docx`: review of an applied ML paper.
 
-| Folder | Problem | Methods |
-|---|---|---|
-| `HW1` | Data quality report on 100K+ hospital records ([UCI Diabetes 130-US Hospitals](https://archive.ics.uci.edu/dataset/296)) | Custom `StatsReport` profiler (pandas), Tableau |
-| `HW2` | Predicting hospital readmission (binary and 3-class) | Decision trees (entropy), one-hot encoding, imputation, tree visualization |
-| `HW3` | Classifying an imbalanced dataset, plus predicting MLB player salaries | KNN with class balancing and standardization, linear regression (MSE, R²) |
-| `HW4` | Binary classification with feature engineering, plus income prediction from census data | Logistic regression with polynomial features (ROC-AUC, precision, recall), MLP neural network regressor |
-| `HW5` | Discovering structure in mushroom species data | K-means clustering, silhouette analysis |
-| `Paper Review.docx` | Review of an applied ML paper | |
+![multiclass decision tree](HW2/multiclass_decision_tree.png)
 
-![Decision tree for multiclass readmission](HW2/multiclass_decision_tree.png)
-
-**Tech:** Python · scikit-learn · pandas · NumPy · Matplotlib · Tableau
-
-One HW3 dataset (`K8.xlsx`, 590 MB) is not included because of GitHub's file-size limit.
+Mostly scikit-learn and pandas. One HW3 file (`K8.xlsx`, 590 MB) is too big for GitHub and isn't included.
